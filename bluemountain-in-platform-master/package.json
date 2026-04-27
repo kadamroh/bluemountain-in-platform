@@ -1,0 +1,47 @@
+{
+  "name": "bluemountain-platfrom",
+  "version": "1.0.0",
+  "description": "A lightweight, extensible Node.js SDK for building distributed services.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs --dts --minify",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "yarn build && node --inspect dist/server.js",
+    "prepublishOnly": "npm run build"
+  },
+  "author": "Narendra Vaddi",
+  "license": "ISC",
+  "dependencies": {
+    "@azure/service-bus": "^7.9.5",
+    "@opentelemetry/api": "^1.9.1",
+    "@opentelemetry/auto-instrumentations-node": "^0.72.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.214.0",
+    "@opentelemetry/resources": "^2.6.1",
+    "@opentelemetry/sdk-node": "^0.214.0",
+    "@opentelemetry/semantic-conventions": "^1.40.0",
+    "axios": "^1.13.4",
+    "etcd3": "^1.1.2",
+    "moment": "2.29.4",
+    "pg": "8.11.1",
+    "pino": "^10.3.1",
+    "pino-loki": "^3.0.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.2.5",
+    "@types/uuid": "9.0.1",
+    "ts-node": "10.9.1",
+    "tsc-alias": "1.8.6",
+    "tslib": "2.6.2",
+    "tsup": "^8.5.1",
+    "typescript": "5.2.2"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./*": "./dist/*"
+  },
+  "files": [
+    "dist"
+  ]
+}

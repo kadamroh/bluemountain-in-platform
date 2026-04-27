@@ -1,0 +1,47 @@
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "module": "commonjs",
+    "target": "ES2019",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": false,
+    "removeComments": false,
+    "baseUrl": "src",
+    "paths": {
+      "tslib": [
+        "node_modules/tslib/tslib.d.ts"
+      ],
+      "@core/*": [
+        "core/*",
+      ],
+      "@schema/*": [
+        "schema/*",
+      ],
+      "@dataLayer/*": [
+        "dataLayer/*",
+      ],
+      "@workflows/*": [
+        "workflows/*",
+      ],
+      "@error/*": [
+        "error/*",
+      ],
+    },
+  },
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
